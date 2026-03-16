@@ -1,0 +1,10 @@
+git add .
+git commit -am ""
+git status
+git log-n 1 --oneline
+git log --oneline
+git checkout -- index.html (Mudanças Não Rastreadas)
+git reset (Mudanças já Rastreadasgit)
+git diff --staged (arquivo que está em stage)
+git diff 945184..548941(mudanças entre dois commits)
+git rm index.html (removendo arquivos do stage deve ser dado commit posteriormente)
